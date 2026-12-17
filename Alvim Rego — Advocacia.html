@@ -1,0 +1,2044 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alvim Rego — Advocacia | Consultoria e Serviços Jurídicos</title>
+  <meta name="description" content="Alvim Rego — Advocacia. Consultoria e serviços jurídicos para particulares e empresas em Portugal. Atendimento personalizado, clareza e acompanhamento responsável.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:title" content="Alvim Rego — Advocacia | Consultoria e Serviços Jurídicos">
+  <meta property="og:description" content="Clareza jurídica para decisões importantes. Acompanhamento jurídico dedicado a particulares e empresas.">
+
+  <!-- Favicon SVG inline (Monograma tipográfico AR) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2313233A'/%3E%3Crect x='4' y='4' width='56' height='56' rx='7' fill='none' stroke='%239A7B4F' stroke-width='1.5'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia, serif' font-size='26' font-weight='400' letter-spacing='1' fill='%23F9F7F2'%3EAR%3C/text%3E%3C/svg%3E">
+
+  <!-- Tipografia (Google Fonts: Lora + Inter com fallbacks de sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <!-- Dados estruturados Schema.org LegalService (apenas informação confirmada) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LegalService",
+    "name": "Alvim Rego — Advocacia",
+    "telephone": "92 059 440",
+    "email": "alvim.rego@gmail.com"
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       1. DESIGN TOKENS & BASE
+       ========================================================================== */
+    :root {
+      /* Paleta Institucional */
+      --color-navy: #13233A;
+      --color-navy-hover: #1C3252;
+      --color-navy-deep: #0E1B2D;
+      --color-ivory: #F9F7F2;
+      --color-white: #FFFFFF;
+      --color-surface-subtle: #F2EFE8;
+      --color-border: #E5E0D5;
+      --color-border-dark: rgba(249, 247, 242, 0.16);
+
+      /* Texto (Contraste WCAG AA >= 4.5:1) */
+      --color-text-primary: #2D3748;
+      --color-text-secondary: #526072;
+      --color-text-on-dark: #F9F7F2;
+      --color-text-on-dark-muted: #CBD5E1;
+
+      /* Destaques & Estados */
+      --color-bronze: #9A7B4F;
+      --color-bronze-text: #7D613B;    /* Contraste WCAG AA em fundo claro */
+      --color-bronze-on-dark: #D2B280; /* Contraste elevado em fundo navy */
+      --color-success: #1E5631;
+      --color-success-bg: #EEF6F0;
+      --color-error: #9B2C2C;
+      --color-error-bg: #FFF5F5;
+
+      /* Tipografia */
+      --font-serif: 'Lora', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+      /* Layout */
+      --container-max: 1120px;
+      --radius-sm: 4px;
+      --radius-md: 8px;
+      --shadow-subtle: 0 4px 20px rgba(19, 35, 58, 0.04);
+      --transition-fast: 180ms ease;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 1rem; /* 16px mínimo */
+      line-height: 1.65;
+      color: var(--color-text-primary);
+      background-color: var(--color-ivory);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      color: var(--color-navy);
+      font-weight: 500;
+      line-height: 1.25;
+      margin-top: 0;
+    }
+
+    p {
+      margin-top: 0;
+      margin-bottom: 1rem;
+      max-width: 65ch;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Foco visível acessível */
+    :focus-visible {
+      outline: 3px solid var(--color-bronze);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    /* Respeito por prefers-reduced-motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 2rem;
+      }
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 1rem;
+      z-index: 1000;
+      background-color: var(--color-navy);
+      color: var(--color-white);
+      padding: 0.75rem 1.25rem;
+      border-radius: var(--radius-sm);
+      font-weight: 500;
+    }
+
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    /* Marcador discreto para dados pendentes */
+    .placeholder-tag {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      color: var(--color-navy);
+      background-color: var(--color-surface-subtle);
+      border: 1px dashed var(--color-bronze);
+      padding: 0.15rem 0.5rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .placeholder-tag--dark {
+      color: var(--color-bronze-on-dark);
+      background-color: rgba(249, 247, 242, 0.08);
+      border-color: rgba(210, 178, 128, 0.55);
+    }
+
+    /* Sobretítulo de secção */
+    .section-eyebrow {
+      display: inline-block;
+      font-family: var(--font-sans);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--color-bronze-text);
+      margin-bottom: 0.75rem;
+    }
+
+    /* Botões (Áreas de toque >= 44x44px) */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 46px;
+      min-width: 44px;
+      padding: 0.7rem 1.5rem;
+      font-family: var(--font-sans);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-align: center;
+      transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .btn-primary {
+      background-color: var(--color-navy);
+      color: var(--color-white);
+      border-color: var(--color-navy);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-navy-hover);
+      border-color: var(--color-navy-hover);
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--color-navy);
+      border-color: var(--color-navy);
+    }
+
+    .btn-secondary:hover {
+      background-color: rgba(19, 35, 58, 0.05);
+    }
+
+    .btn-light {
+      background-color: var(--color-ivory);
+      color: var(--color-navy);
+      border-color: var(--color-ivory);
+    }
+
+    .btn-light:hover {
+      background-color: var(--color-white);
+    }
+
+    /* ==========================================================================
+       2. CABEÇALHO FIXO (INÍCIO · CONTACTO · SOBRE + MARCAR CONSULTA)
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(249, 247, 242, 0.95);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--color-border);
+      transition: box-shadow var(--transition-fast);
+    }
+
+    .site-header.is-scrolled {
+      box-shadow: 0 4px 18px rgba(19, 35, 58, 0.06);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.8rem;
+      min-height: 44px;
+    }
+
+    .brand-monogram {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--color-navy);
+      letter-spacing: 0.01em;
+    }
+
+    .brand-subtitle {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--color-bronze-text);
+      margin-top: 2px;
+    }
+
+    .header-right {
+      display: none;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .nav-list {
+      display: flex;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 2rem;
+    }
+
+    .nav-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--color-text-secondary);
+      position: relative;
+      transition: color var(--transition-fast);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 8px;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--color-bronze);
+      transition: width var(--transition-fast);
+    }
+
+    .nav-link:hover,
+    .nav-link.is-active {
+      color: var(--color-navy);
+    }
+
+    .nav-link:hover::after,
+    .nav-link.is-active::after {
+      width: 100%;
+    }
+
+    .header-cta {
+      min-height: 44px;
+      padding: 0.55rem 1.25rem;
+      font-size: 0.9rem;
+    }
+
+    @media (min-width: 820px) {
+      .header-right {
+        display: flex;
+      }
+    }
+
+    /* Botão Menu Móvel */
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      background: transparent;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      color: var(--color-navy);
+      cursor: pointer;
+    }
+
+    @media (min-width: 820px) {
+      .menu-toggle {
+        display: none;
+      }
+    }
+
+    .mobile-nav {
+      display: none;
+      background-color: var(--color-white);
+      border-bottom: 1px solid var(--color-border);
+      padding: 1rem 1.25rem 1.5rem;
+    }
+
+    .mobile-nav.is-open {
+      display: block;
+    }
+
+    .mobile-nav-list {
+      list-style: none;
+      margin: 0 0 1.25rem;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .mobile-nav-link {
+      display: flex;
+      align-items: center;
+      min-height: 48px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--color-navy);
+      border-bottom: 1px solid var(--color-surface-subtle);
+    }
+
+    .mobile-nav-link:last-child {
+      border-bottom: none;
+    }
+
+    /* ==========================================================================
+       3. SECÇÃO 1 — INÍCIO COM FOTO (#inicio)
+       ========================================================================== */
+    .hero-section {
+      padding: 3.5rem 0 0;
+      scroll-margin-top: 76px;
+    }
+
+    @media (min-width: 900px) {
+      .hero-section {
+        padding: 5.5rem 0 0;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.75rem;
+      align-items: center;
+      padding-bottom: 4rem;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.25fr 0.85fr;
+        gap: 4.5rem;
+        padding-bottom: 5.5rem;
+      }
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 4.4vw, 3.25rem);
+      line-height: 1.16;
+      margin-bottom: 1.35rem;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-lead {
+      font-size: 1.0625rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 2rem;
+      max-width: 54ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-direct-phone {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--color-border);
+      font-size: 0.95rem;
+      color: var(--color-text-secondary);
+    }
+
+    .hero-direct-phone a {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--color-navy);
+      padding: 0.35rem 0;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      transition: color var(--transition-fast);
+    }
+
+    .hero-direct-phone a:hover {
+      color: var(--color-bronze-text);
+    }
+
+    /* Moldura Editorial da Fotografia */
+    .hero-portrait-figure {
+      margin: 0 auto;
+      width: 100%;
+      max-width: 340px;
+    }
+
+    @media (min-width: 900px) {
+      .hero-portrait-figure {
+        max-width: 360px;
+        margin-left: auto;
+        margin-right: 0;
+      }
+    }
+
+    .portrait-frame {
+      background-color: var(--color-white);
+      border: 1px solid rgba(154, 123, 79, 0.45);
+      border-radius: var(--radius-md);
+      padding: 0.65rem;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .portrait-inner {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius-sm);
+      overflow: hidden;
+      background-color: var(--color-navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-fallback {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--color-ivory);
+    }
+
+    .portrait-fallback-monogram {
+      font-family: var(--font-serif);
+      font-size: 3rem;
+      letter-spacing: 0.08em;
+      color: var(--color-bronze-on-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .portrait-fallback-note {
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: var(--color-text-on-dark-muted);
+      border: 1px dashed rgba(210, 178, 128, 0.45);
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .portrait-image {
+      position: relative;
+      z-index: 2;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .portrait-caption {
+      text-align: center;
+      font-size: 0.8125rem;
+      letter-spacing: 0.06em;
+      color: var(--color-text-secondary);
+      margin-top: 0.75rem;
+    }
+
+    /* Faixa de 3 princípios na base da secção Início */
+    .principles-strip {
+      background-color: var(--color-white);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+      padding: 2.5rem 0;
+    }
+
+    .principles-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.75rem;
+    }
+
+    @media (min-width: 768px) {
+      .principles-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2.5rem;
+      }
+    }
+
+    .principle-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.85rem;
+    }
+
+    .principle-num {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--color-bronze-text);
+      flex-shrink: 0;
+    }
+
+    .principle-title {
+      font-family: var(--font-serif);
+      font-size: 1.0625rem;
+      color: var(--color-navy);
+      margin-bottom: 0;
+    }
+
+    /* ==========================================================================
+       4. SECÇÃO 2 — CONTACTO (#contacto)
+       ========================================================================== */
+    .contact-section {
+      padding: 4.5rem 0;
+      background-color: var(--color-ivory);
+      scroll-margin-top: 76px;
+    }
+
+    @media (min-width: 900px) {
+      .contact-section {
+        padding: 6rem 0;
+      }
+    }
+
+    .section-header {
+      margin-bottom: 3rem;
+      max-width: 62ch;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      margin-bottom: 0.85rem;
+    }
+
+    .section-lead {
+      font-size: 1.03125rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 0;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    @media (min-width: 920px) {
+      .contact-grid {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 3.5rem;
+      }
+    }
+
+    /* Cartão de Contactos Diretos (Azul-Marinho) */
+    .direct-card {
+      background-color: var(--color-navy);
+      color: var(--color-text-on-dark);
+      border-radius: var(--radius-md);
+      padding: 2rem 1.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    @media (min-width: 640px) {
+      .direct-card {
+        padding: 2.25rem;
+      }
+    }
+
+    .direct-card-title {
+      color: var(--color-white);
+      font-size: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .direct-list {
+      list-style: none;
+      margin: 0 0 1.75rem;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .direct-list li {
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--color-border-dark);
+    }
+
+    .direct-list li:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .detail-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-bronze-on-dark);
+      margin-bottom: 0.3rem;
+    }
+
+    .direct-phone-link {
+      display: inline-block;
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      color: var(--color-white);
+      min-height: 44px;
+      line-height: 44px;
+    }
+
+    .direct-email-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--color-white);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      word-break: break-word;
+    }
+
+    .direct-email-link:hover {
+      color: var(--color-bronze-on-dark);
+    }
+
+    /* Bloco "Como funciona o atendimento" */
+    .process-card {
+      background-color: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .process-title {
+      font-size: 1.15rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .process-steps {
+      list-style: none;
+      margin: 0 0 1rem;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .process-steps li {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      font-size: 0.95rem;
+      color: var(--color-navy);
+      font-weight: 500;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background-color: var(--color-surface-subtle);
+      border: 1px solid var(--color-bronze);
+      color: var(--color-bronze-text);
+      font-size: 0.8rem;
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    .process-note {
+      font-size: 0.875rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 0;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--color-surface-subtle);
+    }
+
+    /* Cartão do Formulário */
+    .contact-form-card {
+      background-color: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 2rem 1.5rem;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    @media (min-width: 640px) {
+      .contact-form-card {
+        padding: 2.5rem;
+      }
+    }
+
+    .form-title {
+      font-size: 1.35rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .form-subtitle {
+      font-size: 0.9375rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 1.75rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--color-navy);
+      margin-bottom: 0.4rem;
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 46px;
+      padding: 0.65rem 0.85rem;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      color: var(--color-text-primary);
+      background-color: var(--color-white);
+      border: 1px solid #CBD5E0;
+      border-radius: var(--radius-sm);
+      transition: border-color var(--transition-fast);
+    }
+
+    .form-control:focus {
+      border-color: var(--color-navy);
+    }
+
+    .form-control[aria-invalid="true"] {
+      border-color: var(--color-error);
+      background-color: var(--color-error-bg);
+    }
+
+    textarea.form-control {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-error {
+      display: block;
+      font-size: 0.875rem;
+      color: var(--color-error);
+      margin-top: 0.35rem;
+      min-height: 1.2em;
+    }
+
+    .checkbox-group {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .checkbox-group input[type="checkbox"] {
+      width: 22px;
+      height: 22px;
+      margin-top: 0.1rem;
+      accent-color: var(--color-navy);
+      flex-shrink: 0;
+      cursor: pointer;
+    }
+
+    .checkbox-label {
+      font-size: 0.875rem;
+      color: var(--color-text-secondary);
+      cursor: pointer;
+    }
+
+    .form-feedback {
+      margin-top: 1.25rem;
+      padding: 1rem 1.25rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.9375rem;
+      display: none;
+    }
+
+    .form-feedback.is-visible {
+      display: block;
+    }
+
+    .form-feedback--success {
+      background-color: var(--color-success-bg);
+      color: var(--color-success);
+      border: 1px solid rgba(30, 86, 49, 0.28);
+    }
+
+    /* ==========================================================================
+       5. SECÇÃO 3 — SOBRE (#sobre)
+       ========================================================================== */
+    .about-section {
+      background-color: var(--color-white);
+      border-top: 1px solid var(--color-border);
+      padding: 4.5rem 0 5.5rem;
+      scroll-margin-top: 76px;
+    }
+
+    @media (min-width: 900px) {
+      .about-section {
+        padding: 6rem 0 6.5rem;
+      }
+    }
+
+    .about-top-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+      margin-bottom: 4rem;
+    }
+
+    @media (min-width: 860px) {
+      .about-top-grid {
+        grid-template-columns: 1fr 1.15fr;
+        gap: 4.5rem;
+        align-items: start;
+      }
+    }
+
+    .about-bio {
+      font-size: 1.03125rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 0;
+    }
+
+    /* Formação Académica */
+    .academic-heading {
+      font-size: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .academic-timeline {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      border-left: 2px solid var(--color-border);
+      padding-left: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.75rem;
+    }
+
+    .academic-item {
+      position: relative;
+    }
+
+    .academic-item::before {
+      content: "";
+      position: absolute;
+      left: -1.85rem;
+      top: 0.35rem;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: var(--color-bronze);
+      border: 2px solid var(--color-white);
+    }
+
+    .academic-period {
+      display: inline-block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--color-bronze-text);
+      margin-bottom: 0.25rem;
+    }
+
+    .academic-degree {
+      font-family: var(--font-serif);
+      font-size: 1.0625rem;
+      color: var(--color-navy);
+      margin-bottom: 0.25rem;
+    }
+
+    .academic-institution {
+      font-size: 0.9375rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 0;
+    }
+
+    /* Subsecção Áreas de Atuação (Acordeão acessível) */
+    .practice-block {
+      background-color: var(--color-ivory);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 2rem 1.25rem;
+    }
+
+    @media (min-width: 768px) {
+      .practice-block {
+        padding: 2.75rem 3rem;
+      }
+    }
+
+    .practice-header {
+      margin-bottom: 1.75rem;
+    }
+
+    .practice-title {
+      font-size: clamp(1.375rem, 2.5vw, 1.75rem);
+      margin-bottom: 0.45rem;
+    }
+
+    .practice-subtitle {
+      font-size: 0.95rem;
+      color: var(--color-text-secondary);
+      margin-bottom: 0;
+    }
+
+    .accordion {
+      border-top: 1px solid var(--color-border);
+    }
+
+    .accordion-item {
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      min-height: 54px;
+      padding: 0.9rem 0;
+      background: transparent;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      text-align: left;
+      font-family: var(--font-serif);
+      font-size: 1.0625rem;
+      font-weight: 500;
+      color: var(--color-navy);
+      cursor: pointer;
+      transition: color var(--transition-fast);
+    }
+
+    .accordion-trigger:hover {
+      color: var(--color-bronze-text);
+    }
+
+    .accordion-icon {
+      position: relative;
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+    }
+
+    .accordion-icon::before,
+    .accordion-icon::after {
+      content: "";
+      position: absolute;
+      background-color: var(--color-bronze);
+      transition: transform var(--transition-fast), opacity var(--transition-fast);
+    }
+
+    .accordion-icon::before {
+      top: 7px;
+      left: 0;
+      width: 16px;
+      height: 1.5px;
+    }
+
+    .accordion-icon::after {
+      top: 0;
+      left: 7px;
+      width: 1.5px;
+      height: 16px;
+    }
+
+    .accordion-trigger[aria-expanded="true"] .accordion-icon::after {
+      transform: rotate(90deg);
+      opacity: 0;
+    }
+
+    .accordion-panel {
+      padding: 0 0 1.35rem;
+    }
+
+    .accordion-panel[hidden] {
+      display: none;
+    }
+
+    .service-tags {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .service-tags li {
+      font-size: 0.9rem;
+      color: var(--color-text-primary);
+      background-color: var(--color-white);
+      border: 1px solid var(--color-border);
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--radius-sm);
+    }
+
+    /* ==========================================================================
+       6. SECÇÃO 4 — RODAPÉ
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--color-navy);
+      color: var(--color-text-on-dark-muted);
+      padding: 3.5rem 0 2.5rem;
+      font-size: 0.9375rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+      padding-bottom: 2.5rem;
+      border-bottom: 1px solid var(--color-border-dark);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.2fr 0.75fr 1.15fr 0.9fr;
+      }
+    }
+
+    .footer-brand {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      color: var(--color-white);
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-heading {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--color-bronze-on-dark);
+      margin-bottom: 0.85rem;
+    }
+
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .footer-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      color: var(--color-text-on-dark-muted);
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      cursor: pointer;
+      text-align: left;
+      transition: color var(--transition-fast);
+    }
+
+    .footer-link:hover {
+      color: var(--color-white);
+    }
+
+    .footer-link--underline {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .footer-bottom {
+      padding-top: 1.75rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+      font-size: 0.875rem;
+    }
+
+    .legal-disclaimer {
+      max-width: 90ch;
+      margin-bottom: 0;
+    }
+
+    /* ==========================================================================
+       7. MODAL ACESSÍVEL (POLÍTICA DE PRIVACIDADE E COOKIES)
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 500;
+      background-color: rgba(19, 35, 58, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+    }
+
+    .modal-backdrop.is-open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      background-color: var(--color-white);
+      border-radius: var(--radius-md);
+      max-width: 560px;
+      width: 100%;
+      max-height: 88vh;
+      overflow-y: auto;
+      padding: 2rem;
+      box-shadow: 0 20px 50px rgba(19, 35, 58, 0.25);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .modal-title {
+      font-size: 1.35rem;
+      margin-bottom: 0;
+    }
+
+    .modal-close {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      background: transparent;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      color: var(--color-navy);
+      font-size: 1.35rem;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      background-color: var(--color-surface-subtle);
+    }
+  </style>
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Saltar para o conteúdo principal</a>
+
+  <!-- ========================================================================
+       CABEÇALHO FIXO (ORDEM: INÍCIO · CONTACTO · SOBRE + MARCAR CONSULTA)
+       ======================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Alvim Rego — Advocacia, voltar ao início">
+        <svg class="brand-monogram" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+          <rect width="44" height="44" rx="6" fill="#13233A"/>
+          <rect x="3" y="3" width="38" height="38" rx="4" fill="none" stroke="#9A7B4F" stroke-width="1"/>
+          <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="Lora, Georgia, serif" font-size="17" fill="#F9F7F2" letter-spacing="1">AR</text>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Alvim Rego</span>
+          <span class="brand-subtitle">Advocacia</span>
+        </span>
+      </a>
+
+      <div class="header-right">
+        <nav aria-label="Navegação principal">
+          <ul class="nav-list">
+            <li><a href="#inicio" class="nav-link is-active" data-nav="inicio">Início</a></li>
+            <li><a href="#contacto" class="nav-link" data-nav="contacto">Contacto</a></li>
+            <li><a href="#sobre" class="nav-link" data-nav="sobre">Sobre</a></li>
+          </ul>
+        </nav>
+        <a href="#contacto" class="btn btn-primary header-cta">Marcar consulta</a>
+      </div>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Abrir menu de navegação">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel">
+      <ul class="mobile-nav-list">
+        <li><a href="#inicio" class="mobile-nav-link">Início</a></li>
+        <li><a href="#contacto" class="mobile-nav-link">Contacto</a></li>
+        <li><a href="#sobre" class="mobile-nav-link">Sobre</a></li>
+      </ul>
+      <a href="#contacto" class="btn btn-primary" style="width: 100%;">Marcar consulta</a>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- ======================================================================
+         1. SECÇÃO INÍCIO COM FOTO (#inicio)
+         ====================================================================== -->
+    <section class="hero-section" id="inicio" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <span class="section-eyebrow">Advocacia</span>
+          <h1 class="hero-title" id="hero-heading">Clareza jurídica para decisões importantes.</h1>
+          <p class="hero-lead">
+            Acompanhamento jurídico dedicado a particulares e empresas, com análise rigorosa de cada situação e explicação clara das opções disponíveis.
+          </p>
+
+          <div class="hero-actions">
+            <a href="tel:92059440" class="btn btn-primary">Ligar agora</a>
+            <a href="#contacto" class="btn btn-secondary">Pedir contacto</a>
+          </div>
+
+          <div class="hero-direct-phone">
+            <span>Telefone direto:</span>
+            <a href="tel:92059440" aria-label="Ligar para o telefone direto 92 059 440">92 059 440</a>
+          </div>
+        </div>
+
+        <figure class="hero-portrait-figure">
+          <div class="portrait-frame">
+            <div class="portrait-inner">
+              <div class="portrait-fallback" aria-hidden="true">
+                <span class="portrait-fallback-monogram">AR</span>
+                <span class="portrait-fallback-note">logotipo.jpg</span>
+              </div>
+              <img
+                src="logotipo.jpg"
+                alt="Fotografia profissional de Alvim Rego, Advogado"
+                class="portrait-image"
+                onerror="this.style.display='none'">
+            </div>
+          </div>
+          <figcaption class="portrait-caption">Alvim Rego — Advocacia</figcaption>
+        </figure>
+      </div>
+
+      <!-- Faixa discreta com os 3 princípios de atendimento -->
+      <div class="principles-strip" aria-label="Princípios de atendimento">
+        <div class="container">
+          <div class="principles-grid">
+            <div class="principle-item">
+              <span class="principle-num" aria-hidden="true">01.</span>
+              <h2 class="principle-title">Atendimento personalizado</h2>
+            </div>
+            <div class="principle-item">
+              <span class="principle-num" aria-hidden="true">02.</span>
+              <h2 class="principle-title">Explicação clara das opções</h2>
+            </div>
+            <div class="principle-item">
+              <span class="principle-num" aria-hidden="true">03.</span>
+              <h2 class="principle-title">Acompanhamento jurídico responsável</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         2. SECÇÃO CONTACTO (#contacto)
+         ====================================================================== -->
+    <section class="contact-section" id="contacto" aria-labelledby="contacto-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Contacto</span>
+          <h2 class="section-title" id="contacto-heading">Precisa de esclarecer uma questão jurídica?</h2>
+          <p class="section-lead">
+            Cada situação é analisada individualmente, com atenção ao seu contexto específico. Entre em contacto para agendar uma consulta e avaliar o enquadramento do seu assunto.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Coluna Esquerda: Contactos Diretos + Como funciona -->
+          <div>
+            <div class="direct-card">
+              <h3 class="direct-card-title">Contactos diretos</h3>
+              <ul class="direct-list">
+                <li>
+                  <span class="detail-label">Telefone</span>
+                  <a href="tel:92059440" class="direct-phone-link" aria-label="Ligar para 92 059 440">92 059 440</a>
+                </li>
+                <li>
+                  <span class="detail-label">E-mail</span>
+                  <a href="mailto:alvim.rego@gmail.com" class="direct-email-link">alvim.rego@gmail.com</a>
+                </li>
+              </ul>
+              <a href="tel:92059440" class="btn btn-light" style="width: 100%;">Ligar agora</a>
+            </div>
+
+            <div class="process-card" aria-labelledby="processo-heading">
+              <h3 class="process-title" id="processo-heading">Como funciona o atendimento</h3>
+              <ol class="process-steps">
+                <li>
+                  <span class="step-badge" aria-hidden="true">1</span>
+                  <span>Marcação de uma consulta</span>
+                </li>
+                <li>
+                  <span class="step-badge" aria-hidden="true">2</span>
+                  <span>Análise da questão jurídica</span>
+                </li>
+                <li>
+                  <span class="step-badge" aria-hidden="true">3</span>
+                  <span>Definição dos próximos passos</span>
+                </li>
+              </ol>
+              <p class="process-note">
+                Cada situação jurídica tem especificidades próprias e requer análise individual.
+              </p>
+            </div>
+          </div>
+
+          <!-- Coluna Direita: Formulário de Contacto -->
+          <div class="contact-form-card">
+            <h3 class="form-title">Enviar pedido de contacto</h3>
+            <p class="form-subtitle">
+              Preencha os campos abaixo para estruturar o seu pedido. Os campos assinalados com * são obrigatórios.
+            </p>
+
+            <!--
+              Formulário preparado para integração futura (Formspree ou Web3Forms):
+              Substitua action="#" pelo endpoint fornecido, por exemplo:
+              <form id="contact-form" action="https://formspree.io/f/SEU_ID" method="POST" novalidate>
+            -->
+            <form id="contact-form" action="#" method="POST" novalidate>
+              <div class="form-group">
+                <label for="nome" class="form-label">Nome completo *</label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  class="form-control"
+                  autocomplete="name"
+                  required
+                  aria-describedby="erro-nome">
+                <span class="form-error" id="erro-nome" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contacto-direto" class="form-label">Telefone ou E-mail *</label>
+                <input
+                  type="text"
+                  id="contacto-direto"
+                  name="contacto-direto"
+                  class="form-control"
+                  required
+                  aria-describedby="erro-contacto">
+                <span class="form-error" id="erro-contacto" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="area" class="form-label">Área da questão (opcional)</label>
+                <select id="area" name="area" class="form-control">
+                  <option value="">Selecione uma área...</option>
+                  <option value="Consultoria e Serviços Gerais">Consultoria e Serviços Gerais</option>
+                  <option value="Direito Civil e Patrimonial">Direito Civil e Patrimonial</option>
+                  <option value="Direito de Família e Sucessões">Direito de Família e Sucessões</option>
+                  <option value="Direito do Trabalho">Direito do Trabalho</option>
+                  <option value="Direito Comercial e Societário">Direito Comercial e Societário</option>
+                  <option value="Direito Penal">Direito Penal</option>
+                  <option value="Direito Fiscal">Direito Fiscal</option>
+                  <option value="Recursos">Recursos</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="mensagem" class="form-label">Breve descrição da questão *</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  class="form-control"
+                  required
+                  aria-describedby="erro-mensagem"></textarea>
+                <span class="form-error" id="erro-mensagem" role="alert" aria-live="polite"></span>
+              </div>
+
+              <div class="checkbox-group">
+                <input
+                  type="checkbox"
+                  id="consentimento"
+                  name="consentimento"
+                  required
+                  aria-describedby="erro-consentimento">
+                <label for="consentimento" class="checkbox-label">
+                  Autorizo o contacto para resposta a este pedido e compreendo que o envio desta mensagem não constitui parecer jurídico nem substitui uma consulta. *
+                </label>
+              </div>
+              <span class="form-error" id="erro-consentimento" role="alert" aria-live="polite" style="margin-bottom: 1rem;"></span>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar pedido de contacto</button>
+
+              <div class="form-feedback form-feedback--success" id="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. SECÇÃO SOBRE (#sobre)
+         ====================================================================== -->
+    <section class="about-section" id="sobre" aria-labelledby="sobre-heading">
+      <div class="container">
+        <div class="about-top-grid">
+          <div>
+            <span class="section-eyebrow">Sobre</span>
+            <h2 class="section-title" id="sobre-heading">Alvim Rego</h2>
+            <p class="about-bio">
+              Advogado com formação em Direito pela Universidade Lusíada — Lisboa e percurso académico prévio na área quantitativa e económica, orientando a sua prática pela proximidade, clareza na exposição das opções legais e acompanhamento ponderado de cada assunto.
+            </p>
+          </div>
+
+          <div>
+            <h3 class="academic-heading">Formação Académica</h3>
+            <ul class="academic-timeline" aria-label="Percurso académico de Alvim Rego">
+              <li class="academic-item">
+                <span class="academic-period">2003 — 2007</span>
+                <h4 class="academic-degree">Licenciatura em Direito</h4>
+                <p class="academic-institution">
+                  Universidade Lusíada — Lisboa · Média final indicada: 14 valores
+                </p>
+              </li>
+              <li class="academic-item">
+                <span class="academic-period">2002 — 2003</span>
+                <h4 class="academic-degree">Frequência do 1.º ano de Matemática Aplicada à Economia e Gestão</h4>
+                <p class="academic-institution">
+                  Instituto Superior de Economia e Gestão (ISEG), Universidade Técnica de Lisboa
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Subsecção Áreas de Atuação (Acordeão Acessível com 8 áreas exatas) -->
+        <div class="practice-block" aria-labelledby="areas-heading">
+          <div class="practice-header">
+            <h3 class="practice-title" id="areas-heading">Áreas de Atuação</h3>
+            <p class="practice-subtitle">
+              Serviços organizados por área jurídica. Cada situação é avaliada individualmente em função das suas particularidades.
+            </p>
+          </div>
+
+          <div class="accordion" id="areas-accordion">
+            <!-- 1. Consultoria e Serviços Gerais (aberto por predefinição) -->
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="true"
+                aria-controls="panel-consultoria"
+                id="trigger-consultoria">
+                <span>Consultoria e Serviços Gerais</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" id="panel-consultoria" role="region" aria-labelledby="trigger-consultoria">
+                <ul class="service-tags">
+                  <li>Consultas jurídicas</li>
+                  <li>Avenças</li>
+                  <li>Assessoria jurídica a empresas</li>
+                  <li>Reconhecimento de assinaturas</li>
+                  <li>Certificação de documentos</li>
+                  <li>Procurações</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 2. Direito Civil e Patrimonial -->
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="panel-civil"
+                id="trigger-civil">
+                <span>Direito Civil e Patrimonial</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" id="panel-civil" role="region" aria-labelledby="trigger-civil" hidden>
+                <ul class="service-tags">
+                  <li>Petições iniciais</li>
+                  <li>Injunções</li>
+                  <li>Oposições</li>
+                  <li>Contestações</li>
+                  <li>Execuções</li>
+                  <li>Contratos</li>
+                  <li>Contratos-promessa</li>
+                  <li>Insolvência</li>
+                  <li>Reivindicação de propriedade</li>
+                  <li>Usucapião</li>
+                  <li>Arrendamento</li>
+                  <li>Transmissão de bens imóveis</li>
+                  <li>Condomínios</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 3. Direito de Família e Sucessões -->
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="panel-familia"
+                id="trigger-familia">
+                <span>Direito de Família e Sucessões</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" id="panel-familia" role="region" aria-labelledby="trigger-familia" hidden>
+                <ul class="service-tags">
+                  <li>Divórcios</li>
+                  <li>Regulação das responsabilidades parentais</li>
+                  <li>Partilhas</li>
+                  <li>Inventários e impugnações</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 4. Direito do Trabalho -->
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="panel-trabalho"
+                id="trigger-trabalho">
+                <span>Direito do Trabalho</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" id="panel-trabalho" role="region" aria-labelledby="trigger-trabalho" hidden>
+                <ul class="service-tags">
+                  <li>Contratos de trabalho</li>
+                  <li>Procedimentos disciplinares</li>
+                  <li>Despedimento</li>
+                  <li>Contencioso laboral</li>
+                  <li>Resposta à nota de culpa</li>
+                  <li>Impugnação de despedimento</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 5. Direito Comercial e Societário -->
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="panel-comercial"
+                id="trigger-comercial">
+                <span>Direito Comercial e Societário</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" id="panel-comercial" role="region" aria-labelledby="trigger-comercial" hidden>
+                <ul class="service-tags">
+                  <li>Constituição de sociedades</li>
+                  <li>Fusão de sociedades</li>
+                  <li>Transformação de sociedades</li>
+                  <li>Dissolução de sociedades comerciais</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 6. Direito Penal -->
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="panel-penal"
+                id="trigger-penal">
+                <span>Direito Penal</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" id="panel-penal" role="region" aria-labelledby="trigger-penal" hidden>
+                <ul class="service-tags">
+                  <li>Apoio e representação em processos de natureza penal</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 7. Direito Fiscal -->
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="panel-fiscal"
+                id="trigger-fiscal">
+                <span>Direito Fiscal</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" id="panel-fiscal" role="region" aria-labelledby="trigger-fiscal" hidden>
+                <ul class="service-tags">
+                  <li>Apoio em matérias de natureza fiscal</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 8. Recursos -->
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="panel-recursos"
+                id="trigger-recursos">
+                <span>Recursos</span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+              <div class="accordion-panel" id="panel-recursos" role="region" aria-labelledby="trigger-recursos" hidden>
+                <ul class="service-tags">
+                  <li>Interposição e acompanhamento de recursos</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       4. RODAPÉ
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Alvim Rego — Advocacia</div>
+          <p style="margin-bottom: 0;">
+            Apoio jurídico claro, próximo e responsável.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navegação</h2>
+          <ul class="footer-list">
+            <li><a href="#inicio" class="footer-link">Início</a></li>
+            <li><a href="#contacto" class="footer-link">Contacto</a></li>
+            <li><a href="#sobre" class="footer-link">Sobre</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Contactos</h2>
+          <ul class="footer-list">
+            <li>
+              Telefone:
+              <a href="tel:92059440" class="footer-link" style="color: var(--color-white); display: inline;">92 059 440</a>
+            </li>
+            <li>
+              E-mail:
+              <a href="mailto:alvim.rego@gmail.com" class="footer-link" style="color: var(--color-white); display: inline;">alvim.rego@gmail.com</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Informação Legal</h2>
+          <ul class="footer-list">
+            <li>
+              <button type="button" class="footer-link footer-link--underline js-open-legal" data-legal="privacidade">
+                Política de Privacidade
+              </button>
+            </li>
+            <li>
+              <button type="button" class="footer-link footer-link--underline js-open-legal" data-legal="cookies">
+                Política de Cookies
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="legal-disclaimer">
+          O conteúdo disponibilizado neste website tem caráter meramente informativo e não constitui aconselhamento jurídico nem substitui uma consulta jurídica.
+        </p>
+        <p style="margin-bottom: 0;">&copy; <span id="current-year"></span> Alvim Rego — Advocacia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       MODAL ACESSÍVEL (POLÍTICA DE PRIVACIDADE E POLÍTICA DE COOKIES)
+       ======================================================================== -->
+  <div
+    class="modal-backdrop"
+    id="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true">
+    <div class="modal-dialog" id="modal-dialog" tabindex="-1">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Fechar janela">&times;</button>
+      </div>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       JAVASCRIPT VANILLA PURO
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* 1. Ano atual no rodapé */
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
+      }
+
+      /* 2. Cabeçalho fixo com sombra discreta + destaque da secção ativa */
+      const header = document.getElementById('site-header');
+      const navLinks = document.querySelectorAll('.nav-list .nav-link');
+      const sections = document.querySelectorAll('main > section[id]');
+
+      function updateHeaderState() {
+        if (window.scrollY > 12) {
+          header.classList.add('is-scrolled');
+        } else {
+          header.classList.remove('is-scrolled');
+        }
+
+        const scrollPos = window.scrollY + 140;
+        let activeId = 'inicio';
+
+        sections.forEach(function (sec) {
+          if (scrollPos >= sec.offsetTop) {
+            activeId = sec.getAttribute('id');
+          }
+        });
+
+        navLinks.forEach(function (link) {
+          link.classList.toggle('is-active', link.getAttribute('data-nav') === activeId);
+        });
+      }
+
+      window.addEventListener('scroll', updateHeaderState, { passive: true });
+      updateHeaderState();
+
+      /* 3. Menu móvel acessível */
+      const menuToggle = document.getElementById('menu-toggle');
+      const mobileNav = document.getElementById('mobile-nav');
+      const mobileLinks = mobileNav.querySelectorAll('a');
+
+      function closeMobileMenu() {
+        mobileNav.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Abrir menu de navegação');
+      }
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = mobileNav.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+        menuToggle.setAttribute('aria-label', isOpen ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+      });
+
+      mobileLinks.forEach(function (link) {
+        link.addEventListener('click', closeMobileMenu);
+      });
+
+      /* 4. Acordeão acessível para Áreas de Atuação */
+      const accordionTriggers = document.querySelectorAll('#areas-accordion .accordion-trigger');
+      accordionTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
+          const panelId = trigger.getAttribute('aria-controls');
+          const panel = document.getElementById(panelId);
+
+          trigger.setAttribute('aria-expanded', String(!isExpanded));
+          if (panel) {
+            panel.hidden = isExpanded;
+          }
+        });
+      });
+
+      /* 5. Modal acessível para Política de Privacidade e Política de Cookies */
+      const modalBackdrop = document.getElementById('modal-backdrop');
+      const modalTitle = document.getElementById('modal-title');
+      const modalBody = document.getElementById('modal-body');
+      const modalClose = document.getElementById('modal-close');
+      let lastFocusedEl = null;
+
+      function openModal(title, htmlContent) {
+        lastFocusedEl = document.activeElement;
+        modalTitle.textContent = title;
+        modalBody.innerHTML = htmlContent;
+        modalBackdrop.classList.add('is-open');
+        modalBackdrop.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        modalClose.focus();
+      }
+
+      function closeModal() {
+        modalBackdrop.classList.remove('is-open');
+        modalBackdrop.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        if (lastFocusedEl && typeof lastFocusedEl.focus === 'function') {
+          lastFocusedEl.focus();
+        }
+      }
+
+      modalClose.addEventListener('click', closeModal);
+      modalBackdrop.addEventListener('click', function (e) {
+        if (e.target === modalBackdrop) {
+          closeModal();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          if (modalBackdrop.classList.contains('is-open')) {
+            closeModal();
+          } else if (mobileNav.classList.contains('is-open')) {
+            closeMobileMenu();
+            menuToggle.focus();
+          }
+        }
+      });
+
+      document.querySelectorAll('.js-open-legal').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const type = btn.getAttribute('data-legal');
+          const title = type === 'privacidade' ? 'Política de Privacidade' : 'Política de Cookies';
+          const placeholder =
+            type === 'privacidade'
+              ? '[TEXTO LEGAL DA POLÍTICA DE PRIVACIDADE A FORNECER]'
+              : '[TEXTO LEGAL DA POLÍTICA DE COOKIES A FORNECER]';
+
+          const content =
+            '<p>O texto legal definitivo para esta secção será inserido assim que fornecido.</p>' +
+            '<p><span class="placeholder-tag">' + placeholder + '</span></p>' +
+            '<p style="font-size: 0.875rem; color: var(--color-text-secondary); margin-bottom: 0;">Este website não utiliza cookies de rastreamento nem envia dados automaticamente para terceiros sem integração configurada.</p>';
+
+          openModal(title, content);
+        });
+      });
+
+      /* 6. Validação acessível do formulário de contacto */
+      const form = document.getElementById('contact-form');
+      const feedbackEl = document.getElementById('form-feedback');
+
+      function setFieldError(field, errorId, message) {
+        const errorEl = document.getElementById(errorId);
+        if (message) {
+          field.setAttribute('aria-invalid', 'true');
+          errorEl.textContent = message;
+        } else {
+          field.removeAttribute('aria-invalid');
+          errorEl.textContent = '';
+        }
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        feedbackEl.classList.remove('is-visible');
+        feedbackEl.textContent = '';
+
+        const nome = document.getElementById('nome');
+        const contacto = document.getElementById('contacto-direto');
+        const mensagem = document.getElementById('mensagem');
+        const consentimento = document.getElementById('consentimento');
+
+        let firstInvalid = null;
+
+        if (!nome.value.trim()) {
+          setFieldError(nome, 'erro-nome', 'Por favor, indique o seu nome completo.');
+          firstInvalid = firstInvalid || nome;
+        } else {
+          setFieldError(nome, 'erro-nome', '');
+        }
+
+        if (contacto.value.trim().length < 6) {
+          setFieldError(contacto, 'erro-contacto', 'Por favor, indique um telefone ou endereço de e-mail válido.');
+          firstInvalid = firstInvalid || contacto;
+        } else {
+          setFieldError(contacto, 'erro-contacto', '');
+        }
+
+        if (mensagem.value.trim().length < 10) {
+          setFieldError(mensagem, 'erro-mensagem', 'Por favor, descreva brevemente a sua questão (mínimo de 10 caracteres).');
+          firstInvalid = firstInvalid || mensagem;
+        } else {
+          setFieldError(mensagem, 'erro-mensagem', '');
+        }
+
+        if (!consentimento.checked) {
+          setFieldError(consentimento, 'erro-consentimento', 'É necessário confirmar o consentimento para prosseguir.');
+          firstInvalid = firstInvalid || consentimento;
+        } else {
+          setFieldError(consentimento, 'erro-consentimento', '');
+        }
+
+        if (firstInvalid) {
+          firstInvalid.focus();
+          return;
+        }
+
+        feedbackEl.innerHTML =
+          '<strong>Os dados do seu pedido foram validados com sucesso.</strong><br>' +
+          'Este formulário está pronto para integração com um serviço de envio. Para contacto direto imediato, ligue para ' +
+          '<a href="tel:92059440" style="text-decoration: underline; font-weight: 600;">92 059 440</a> ou escreva para ' +
+          '<a href="mailto:alvim.rego@gmail.com" style="text-decoration: underline; font-weight: 600;">alvim.rego@gmail.com</a>.';
+        feedbackEl.classList.add('is-visible');
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>
